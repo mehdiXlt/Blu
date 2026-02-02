@@ -1,0 +1,8 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0a1f44;
+  color: #e0f7ff;
+}

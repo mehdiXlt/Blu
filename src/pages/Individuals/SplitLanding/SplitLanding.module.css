@@ -1,0 +1,80 @@
+.splitContainer {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: row;
+  overflow: hidden;
+}
+
+
+
+.side {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 1.2s ease;
+  position: relative;
+}
+
+.side:hover {
+  flex: 1.08;
+}
+
+.content {
+  text-align: center;
+  padding: 2rem;
+  max-width: 90%;
+}
+
+.title {
+  font-size: clamp(1.5rem, 4vw, 3rem);
+  font-weight: 600;
+  margin: 0 0 0rem 0;
+}
+
+.subtitle {
+  font-weight: 500;
+  margin: 0;
+  opacity: 0.9;
+}
+
+.and {
+  font-weight: 400;
+  opacity: 0.85;
+}
+
+/* Mobile / Tablet - stack vertically */
+@media (max-width: 1023px) {
+  .splitContainer {
+    flex-direction: column;
+  }
+
+  .side {
+    height: 50vh;
+  }
+
+  .side:hover {
+    flex: 1;
+  }
+
+  .title {
+    font-size: clamp(2.8rem, 10vw, 5rem);
+  }
+
+  .subtitle {
+    font-size: clamp(1.4rem, 5vw, 2.2rem);
+  }
+}
+
+/* Text colors */
+.side:first-child .title,
+.side:first-child .subtitle {
+  color: #00314D;
+}
+
+.side:last-child .title,
+.side:last-child .subtitle {
+  color: white;
+}
